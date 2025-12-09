@@ -1,0 +1,57 @@
+<literatura>
+    <obra>
+        <autor>Stephen King</autor>
+        <titulo>Después del anochecer</titulo>
+        <subcategoria>Cuentos</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+
+    <obra>
+        <autor>Stephen King</autor>
+        <titulo>El hombre del traje negro</titulo>
+        <subcategoria>Cuentos</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+
+    <obra>
+        <autor>Hermanos Grimm</autor>
+        <titulo>Hansel y Gretel</titulo>
+        <subcategoria>Cuentos</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+
+    <obra>
+        <autor>Hermanos Grimm</autor>
+        <titulo>La cenicienta</titulo>
+        <subcategoria>Cuentos</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+
+    <obra>
+        <autor>Dostoyevski</autor>
+        <titulo>El pequeño héroe</titulo>
+        <subcategoria>Cuentos</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+
+    <obra>
+        <autor>Dostoyevski</autor>
+        <titulo>Un ladrón honesto</titulo>
+        <subcategoria>Cuentos</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+
+    <obra>
+        <autor>Esopo</autor>
+        <titulo>El león enamorado</titulo>
+        <subcategoria>Fábulas</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+
+    <obra>
+        <autor>Esopo</autor>
+        <titulo>El ratón de ciudad y el ratón de campo</titulo>
+        <subcategoria>Fábulas</subcategoria>
+        <categoria>Narrativa</categoria>
+    </obra>
+</literatura>
